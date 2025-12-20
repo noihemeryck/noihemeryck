@@ -1,10 +1,7 @@
-- 👋 Hi, I’m @noihemeryck
+- 👋 Hi, I’m Noi Hemeryck
 - 👀 I’m interested in videogames
 - 🌱 I’m currently learning Graduate Programming
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: they/them
-- ⚡ Fun fact: ...
+
 
 <!---
 noihemeryck/noihemeryck is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
