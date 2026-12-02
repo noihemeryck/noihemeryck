@@ -1,6 +1,6 @@
-- 👋 Hi, I’m Noi Hemeryck
+- 👋 Hi, I’m Noi
 - 👀 I’m interested in videogames
-- 🌱 I’m currently learning Graduate Programming
+- 🌱 I’m currently learning Python in my free time
 
 
 <!---
